@@ -1,0 +1,41 @@
+# Python cache & virtual env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+*.db
+
+# Virtual environment folders
+env/
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+*.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# SQLite database (optional if you don’t want to push it)
+app.db
+
+# Uploaded media files
+media/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Uvicorn PID
+*.pid
